@@ -1,5 +1,3 @@
-# Architecture and Glossary
-
 Classic runs as a local process. It opens Moonraker's primary WebSocket, sends JSON-RPC requests, matches response IDs and handles shared notifications separately. Moonraker forwards script execution to Klippy. Output buffering is bounded to keep local delays from obscuring connection, deadline and signal handling.
 
 Afterimage shares endpoint and credential handling for its projected status query. Capture validates and stores only the preset's fields. Its local comparison path can operate independently of the WebSocket. PHASEGLASS uses a separate observer worker. Its dedicated connection owns discovery, status subscription and lifecycle. The foreground renderer reads immutable snapshots from that worker without awaiting network I/O.

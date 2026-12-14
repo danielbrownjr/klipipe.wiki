@@ -1,5 +1,3 @@
-# Supported Platforms
-
 Klipipe needs Python 3.10 or newer on a Unix-like host. The release wheel is pure Python (`py3-none-any`). The table describes the environments exercised for v0.4.0. Wheel compatibility alone does not establish terminal or printer support.
 
 | Client environment | v0.4.0 evidence and scope |

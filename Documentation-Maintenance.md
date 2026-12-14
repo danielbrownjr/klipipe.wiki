@@ -1,5 +1,3 @@
-# Documentation Maintenance
-
 Keep the default examples runnable against the newest published beta. Keep development pages labelled and pinned to the inspected source. Review the wiki when a release ships, public help changes, platform evidence changes, or the supported status of an experimental capability changes.
 
 ## Update a release

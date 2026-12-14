@@ -1,5 +1,3 @@
-# Scripts and Automation
-
 These examples target a controlled development Moonraker on loopback. Add your [endpoint options](Configuration-Reference) before the G-code argument for another development target. Classic sends each script to the ordinary G-code queue. Review scripts and verify the destination before submission.
 
 ## Keep a diagnostic transcript

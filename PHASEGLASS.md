@@ -1,5 +1,3 @@
-# PHASEGLASS
-
 **Available in the [v0.4.0 beta](https://github.com/danielbrownjr/klipipe/releases/tag/v0.4.0).** Install the release once to get both Classic and PHASEGLASS.
 
 PHASEGLASS is a read-only terminal workbench built around the Neon Deck. It puts thermal scopes, live responses and Klippy state in one terminal. It uses a dedicated observation connection with bounded reads and subscriptions. Use Classic for explicit G-code execution. See [Release and Capability Provenance](Release-and-Capability-Provenance) for the release and qualification evidence.

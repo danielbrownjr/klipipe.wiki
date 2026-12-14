@@ -1,5 +1,3 @@
-# Troubleshooting
-
 | Symptom | What to check |
 | --- | --- |
 | `klip` or `phaseglass` is missing | Activate the virtual environment in the shell where you installed it. If using pipx, check that its command directory is on that shell's path. Verify the installed version with `klip --version` or `phaseglass --version`. |

@@ -1,5 +1,3 @@
-# Release History
-
 GitHub lists these published builds as **prereleases**. v0.4.0 is the newest published beta and the baseline for this wiki's installation and Classic reference. Follow the release pages for the artifacts and `SHA256SUMS`.
 
 | Published UTC | Release | What changed |

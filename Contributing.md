@@ -1,5 +1,3 @@
-# Contributing
-
 For code, use the production repository. Clone with SSH, pick the baseline that reproduces the issue and inspect the project instructions before running checks.
 
 ```bash

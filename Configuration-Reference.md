@@ -1,5 +1,3 @@
-# Configuration Reference
-
 This reference applies to **v0.4.0**. Configure the current process using CLI options and environment variables. Klipipe reads no application config file or named profile. The shell determines inherited environment values.
 
 | Setting | Resolution |

@@ -1,5 +1,3 @@
-# Interactive Console and Follow
-
 ## Interactive console
 
 On an authorized development target, `klip --interactive` opens a prompt. Enter submits the current nonblank line as one G-code request. Ctrl-D on an empty prompt ends the session.

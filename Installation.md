@@ -1,5 +1,3 @@
-# Installation
-
 Klipipe runs where you type `klip`. On a workstation, install it in your workstation shell. If you work in an SSH session, install it on that remote Unix host and run the commands inside the session. Moonraker must already be running on the Klipper host. Klipipe is a client and needs no firmware changes.
 
 ## Install the published beta

@@ -1,5 +1,3 @@
-# Afterimage
-
 Afterimage helps macro authors spot a mode or override that changed between two observations. It shipped in the **v0.2.0 beta**. Capture asks Moonraker for four fields from `gcode_move`. Comparison reads local files and can run with the machine and network offline.
 
 ## Try it offline

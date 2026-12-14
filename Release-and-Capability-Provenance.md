@@ -1,5 +1,3 @@
-# Release and Capability Provenance
-
 This register records the basis for documentation claims, reconciled for the v0.4.0 publication on 2026-12-14. Commit IDs in published rows are peeled tag commits. Qualification applies to the cited release or candidate and its exercised configuration.
 
 | Source identity | Disposition | Documentation scope and evidence |

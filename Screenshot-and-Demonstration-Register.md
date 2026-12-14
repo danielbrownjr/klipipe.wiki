@@ -1,5 +1,3 @@
-# Screenshot and Demonstration Register
-
 These assets are proposed. Each should come from the actual command or workbench rendering on the recorded build with synthetic data. Use the original Klipipe header and PHASEGLASS palettes. Prefer text transcripts when a screenshot adds no information.
 
 | Proposed asset | Page and purpose | Build and fixture | Acceptance |

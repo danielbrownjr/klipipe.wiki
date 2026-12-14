@@ -1,5 +1,3 @@
-# Connecting to Moonraker
-
 Talk to Moonraker's primary JSON-RPC WebSocket. The default is `ws://127.0.0.1:7125/websocket`. Loopback refers to the host running `klip`. In an SSH shell on the Moonraker host it refers to that host. In a workstation terminal it refers to the workstation.
 
 | Connection | Example, run where `klip` is installed |

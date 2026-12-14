@@ -1,5 +1,3 @@
-# Quick Start
-
 Run these commands in the shell where you [installed Klipipe](Installation). `--help` and `--version` work without Moonraker.
 
 ```bash

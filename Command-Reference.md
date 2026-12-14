@@ -1,5 +1,3 @@
-# Command Reference
-
 Public commands in **v0.4.0**.
 
 | Invocation | Input and effect |

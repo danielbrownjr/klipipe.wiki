@@ -1,5 +1,3 @@
-# Development and Roadmap
-
 The published v0.4.0 beta includes [Classic console observation and completion](Interactive-Console-and-Follow), [Afterimage](Afterimage) and the [PHASEGLASS workbench](PHASEGLASS). Use [Release History](Release-History) to identify the public version that provides a feature.
 
 | Item | Status |

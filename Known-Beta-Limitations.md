@@ -1,5 +1,3 @@
-# Known Beta Limitations
-
 ## Ghostty Unicode rendering on Apple Silicon
 
 A post-release observation on native Apple Silicon macOS used CPython 3.15.3, ncurses 6.0 patch 20150808, a UTF-8 locale and Ghostty with `TERM=xterm-ghostty`. The PHASEGLASS display showed malformed glyphs, corrupted progress indicators, misaligned panel headings and broken borders. Thermal scopes showed similar glyph corruption.

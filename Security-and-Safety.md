@@ -1,5 +1,3 @@
-# Security and Safety
-
 | Workflow | Authority |
 | --- | --- |
 | Classic one-shot and interactive | Submit operator-provided scripts through `printer.gcode.script` using the connection's Moonraker authority. Commands can move or heat the machine or otherwise change its state. |
