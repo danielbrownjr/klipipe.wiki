@@ -1,8 +1,8 @@
 # PHASEGLASS
 
-**Unreleased development preview under final qualification.** This guide describes the draft workbench at `b03e31340ac3293ddc927fb3fa47141a9eda6f8a`. The v0.2.0 beta has no PHASEGLASS launcher, and its presence in a candidate distribution does not confer release availability.
+**Unreleased development preview under final qualification.** This guide describes the draft workbench using the presentation contract at `b03e31340ac3293ddc927fb3fa47141a9eda6f8a`. The v0.2.0 beta has no PHASEGLASS launcher, and its presence in a candidate distribution does not confer release availability.
 
-PHASEGLASS is a read-only terminal workbench built around the Neon Deck. It puts thermal scopes, live responses and Klippy state in one terminal. It uses a dedicated observation connection with bounded reads and subscriptions. Use Classic for explicit G-code execution.
+PHASEGLASS is a read-only terminal workbench built around the Neon Deck. It puts thermal scopes, live responses and Klippy state in one terminal. It uses a dedicated observation connection with bounded reads and subscriptions. Use Classic for explicit G-code execution. See [Release and Capability Provenance](Release-and-Capability-Provenance) for the draft and the documentation baseline.
 
 ## Start the workbench
 
