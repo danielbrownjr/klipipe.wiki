@@ -16,7 +16,7 @@ This Bash example prompts silently and passes the key to a single local `klip` p
 
 Use `wss://` for credentials sent over the network. Python verifies the server certificate and hostname. For a private CA, point `SSL_CERT_FILE` to a trusted CA bundle available to the process. Keep the URL hostname consistent with the certificate.
 
-Literal loopback addresses such as `127.0.0.1` and `::1` can carry credentials over `ws://` in cleartext to a local listener. Hostnames, including `localhost`, are outside that exception. Classic's `--allow-insecure-auth` explicitly permits cleartext credentials and attempts to warn before connecting. Prefer verified TLS for remote access. The PHASEGLASS preview has no cleartext override.
+Literal loopback addresses such as `127.0.0.1` and `::1` can carry credentials over `ws://` in cleartext to a local listener. Hostnames, including `localhost`, are outside that exception. Classic's `--allow-insecure-auth` explicitly permits cleartext credentials and attempts to warn before connecting. Prefer verified TLS for remote access. PHASEGLASS requires TLS for remote authenticated connections and offers no cleartext override.
 
 Protect process environments and captured output. Klipipe masks the configured credential in covered console and RPC output, but other secrets or private printer data can still appear. A Moonraker credential may authorize actions through other clients as well as through Classic.
 

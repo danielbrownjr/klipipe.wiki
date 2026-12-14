@@ -4,14 +4,14 @@ Klipipe runs where you type `klip`. On a workstation, install it in your worksta
 
 ## Install the published beta
 
-Use CPython 3.10 or newer on a Unix-like host with `venv` and pip. Download the v0.2.0 wheel and `SHA256SUMS` from the [v0.2.0 release](https://github.com/danielbrownjr/klipipe/releases/tag/v0.2.0). Run these commands in Bash from the download directory.
+Use CPython 3.10 or newer on a Unix-like host with `venv` and pip. Download the v0.4.0 wheel and `SHA256SUMS` from the [v0.4.0 release](https://github.com/danielbrownjr/klipipe/releases/tag/v0.4.0). Run these commands in Bash from the download directory.
 
 ```bash
 # Linux
-sha256sum klipipe-0.2.0-py3-none-any.whl
+sha256sum klipipe-0.4.0-py3-none-any.whl
 
 # macOS
-shasum -a 256 klipipe-0.2.0-py3-none-any.whl
+shasum -a 256 klipipe-0.4.0-py3-none-any.whl
 ```
 
 Compare the result with the wheel entry in `SHA256SUMS` before proceeding. The manifest also lists the source archive.
@@ -19,19 +19,22 @@ Compare the result with the wheel entry in `SHA256SUMS` before proceeding. The m
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install ./klipipe-0.2.0-py3-none-any.whl
+python -m pip install ./klipipe-0.4.0-py3-none-any.whl
 klip --version
 klip --help
+phaseglass --help
 ```
 
-Expect `klip 0.2.0`. If pipx is already available, use `pipx install ./klipipe-0.2.0-py3-none-any.whl` for a separate environment. The wheel requires `websockets>=16,<17`. Pip normally resolves it using the configured package index. For an offline install, bring a compatible dependency wheel and supply the directory with pip's `--no-index --find-links`.
+Expect `klip 0.4.0`. The published wheel and source archive retain an older README. Use the installation commands on this page or the v0.4.0 release page. For the full checksum manifest check, download both distributions.
+
+For PHASEGLASS sessions, use a foreground terminal with Python curses and usable terminfo. If pipx is already available, use `pipx install ./klipipe-0.4.0-py3-none-any.whl` for a separate environment. The wheel requires `websockets>=16,<17`. Pip normally resolves it using the configured package index. For an offline install, bring a compatible dependency wheel and supply the directory with pip's `--no-index --find-links`.
 
 ## Install the same version from source
 
 SSH cloning requires Git and a configured GitHub SSH identity. Run this in a directory where you want a new checkout.
 
 ```bash
-git clone --branch v0.2.0 --single-branch git@github.com:danielbrownjr/klipipe.git
+git clone --branch v0.4.0 --single-branch git@github.com:danielbrownjr/klipipe.git
 cd klipipe
 python3 -m venv .venv
 source .venv/bin/activate

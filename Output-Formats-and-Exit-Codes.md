@@ -1,6 +1,6 @@
 # Output Formats and Exit Codes
 
-In v0.2.0, plain Classic console output goes to stdout. Prompts, session headers and diagnostics go to stderr. JSON Lines keeps stdout machine-readable and suppresses Classic prompts and styling. Terminal line wrapping does not change the underlying console message. Console broadcasts are independent of the local RPC, even when they arrive during that RPC.
+In v0.4.0, plain Classic console output goes to stdout. Prompts, session headers and diagnostics go to stderr. JSON Lines keeps stdout machine-readable and suppresses Classic prompts and styling. In plain output to a TTY, peer control characters other than LF appear as visible escapes by default. Files and pipes receive credential-masked console text. Use `--raw-console` only for trusted peers. Observation's versioned JSON Lines format uses separate event types with no script outcome. [Observation guide](https://github.com/danielbrownjr/klipipe/blob/v0.4.0/docs/OBSERVATION.md) Console broadcasts are independent of the local RPC, even when they arrive during that RPC.
 
 ```json
 {"type":"console","scope":"broadcast","text":"// Klipper state: Ready"}

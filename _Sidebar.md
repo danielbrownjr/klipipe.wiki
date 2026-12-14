@@ -19,10 +19,10 @@
 
 - [Capture, Compare and Diagnose](Afterimage)
 
-**Development**
+**PHASEGLASS**
 
-- [PHASEGLASS · Unreleased](PHASEGLASS)
-- [Development and Roadmap](Development-and-Roadmap)
+- [PHASEGLASS Workbench](PHASEGLASS)
+- [Known Beta Limitations](Known-Beta-Limitations)
 
 **Reference**
 
@@ -30,6 +30,7 @@
 - [Security and Safety](Security-and-Safety)
 - [Architecture and Glossary](Architecture-and-Glossary)
 - [Release History](Release-History)
+- [Development and Roadmap](Development-and-Roadmap)
 - [Release and Capability Provenance](Release-and-Capability-Provenance)
 - [Contributing](Contributing)
 - [Documentation Maintenance](Documentation-Maintenance)

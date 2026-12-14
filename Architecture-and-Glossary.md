@@ -2,7 +2,7 @@
 
 Classic runs as a local process. It opens Moonraker's primary WebSocket, sends JSON-RPC requests, matches response IDs and handles shared notifications separately. Moonraker forwards script execution to Klippy. Output buffering is bounded to keep local delays from obscuring connection, deadline and signal handling.
 
-Afterimage shares endpoint and credential handling for its projected status query. Capture validates and stores only the preset's fields. Its local comparison path can operate independently of the WebSocket. The PHASEGLASS preview adds a separate observer worker. Its dedicated connection owns discovery, status subscription and lifecycle. The foreground renderer reads immutable snapshots from that worker without awaiting network I/O.
+Afterimage shares endpoint and credential handling for its projected status query. Capture validates and stores only the preset's fields. Its local comparison path can operate independently of the WebSocket. PHASEGLASS uses a separate observer worker. Its dedicated connection owns discovery, status subscription and lifecycle. The foreground renderer reads immutable snapshots from that worker without awaiting network I/O.
 
 | Term | Meaning |
 | --- | --- |
@@ -18,4 +18,4 @@ Afterimage shares endpoint and credential handling for its projected status quer
 | Software MCU | Klipper simulation target used for isolated protocol and workflow tests. |
 | Snapshot | Afterimage's portable local record of the selected fields, availability and capture time. |
 
-[Tagged Classic architecture](https://github.com/danielbrownjr/klipipe/blob/v0.2.0/docs/ARCHITECTURE.md) · [Security and Safety](Security-and-Safety)
+[Tagged Classic architecture](https://github.com/danielbrownjr/klipipe/blob/v0.4.0/docs/ARCHITECTURE.md) · [Security and Safety](Security-and-Safety)

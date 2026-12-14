@@ -1,12 +1,12 @@
 # PHASEGLASS
 
-**Unreleased development preview under final qualification.** This guide describes the draft workbench using the presentation contract at `b03e31340ac3293ddc927fb3fa47141a9eda6f8a`. The v0.2.0 beta has no PHASEGLASS launcher, and its presence in a candidate distribution does not confer release availability.
+**Available in the [v0.4.0 beta](https://github.com/danielbrownjr/klipipe/releases/tag/v0.4.0).** Install the release once to get both Classic and PHASEGLASS.
 
-PHASEGLASS is a read-only terminal workbench built around the Neon Deck. It puts thermal scopes, live responses and Klippy state in one terminal. It uses a dedicated observation connection with bounded reads and subscriptions. Use Classic for explicit G-code execution. See [Release and Capability Provenance](Release-and-Capability-Provenance) for the draft and the documentation baseline.
+PHASEGLASS is a read-only terminal workbench built around the Neon Deck. It puts thermal scopes, live responses and Klippy state in one terminal. It uses a dedicated observation connection with bounded reads and subscriptions. Use Classic for explicit G-code execution. See [Release and Capability Provenance](Release-and-Capability-Provenance) for the release and qualification evidence.
 
 ## Start the workbench
 
-Use these forms only in an environment already set up with an authorized development candidate. Run on the host that has the candidate installed. The following help commands are local.
+Use these forms after installing v0.4.0. Run on the host that has the candidate installed. The following help commands are local.
 
 ```bash
 klip -pg --help
@@ -14,7 +14,7 @@ klip --pg --help
 phaseglass --help
 ```
 
-For a controlled development server, substitute its TLS WebSocket URL.
+For a remote Moonraker, substitute its TLS WebSocket URL.
 
 ```bash
 phaseglass --url wss://printer.example.net/moonraker/websocket --theme instrument
@@ -22,7 +22,7 @@ phaseglass --url wss://printer.example.net/moonraker/websocket --theme instrumen
 
 Put the exact ASCII selector `-pg` or `--pg` first after `klip`. The dedicated launcher accepts whole option names.
 
-| Option | Preview behavior |
+| Option | v0.4.0 behavior |
 | --- | --- |
 | `--url URL` | Full `ws://` or `wss://` endpoint with path, without credentials, query or fragment |
 | `--host HOST`, `--port PORT` | Alternative to `--url`. Defaults to `ws://127.0.0.1:7125/websocket`. |
@@ -32,7 +32,7 @@ Put the exact ASCII selector `-pg` or `--pg` first after `klip`. The dedicated l
 | `--afterimage BEFORE AFTER` | Select two local snapshots for the comparison view |
 | `--help`, `--version` | Local help or distribution version |
 
-The process requires foreground TTY input and output, Python curses, and usable full-screen terminfo. It waits for a viewport of at least **31 columns × 15 rows** before starting the observer. Widen the pane for three side-by-side scopes, or use the compact single-scope layout. `NO_COLOR` selects monochrome. In SSH, allocate a PTY and use the remote host's terminfo. A plain pipe or log sink is unsuitable for the full-screen display. Use verified TLS or a literal loopback IP for authenticated sessions. See [Authentication and TLS](Authentication-and-TLS).
+The process requires foreground TTY input and output, Python curses, and usable full-screen terminfo. It waits for a viewport of at least **31 columns × 15 rows** before starting the observer. Resize to switch between the compact single-scope deck and the wider deck. At 68 columns × 20 rows or larger, the deck can show up to three scopes. If you shrink below the minimum after startup, the reduced screen covers the views until the pane is large enough again. `NO_COLOR` selects monochrome. In SSH, allocate a PTY and use the remote host's terminfo. A plain pipe or log sink is unsuitable for the full-screen display. Use verified TLS or a literal loopback IP for authenticated sessions. Set either `MOONRAKER_API_KEY` or `MOONRAKER_ACCESS_TOKEN` for a protected connection. See [Authentication and TLS](Authentication-and-TLS).
 
 ## Neon Deck, thermal scopes and job detail
 
@@ -62,8 +62,10 @@ Holding the view freezes what you inspect on screen. It has no effect on machine
 
 When scripting the launcher for a qualified test harness, ordinary quit exits 0. Argument and startup terminal errors exit 2. Observer or presentation errors, including shutdown overruns, exit 3. Caught SIGINT, SIGTERM, SIGHUP and SIGQUIT map to 130, 143, 129 and 131 respectively. Use a foreground TTY when opening the workbench.
 
-## Safety and scope
+## Compatibility and safety
+
+See [Supported Platforms](Supported-Platforms) for the release evidence and [Known Beta Limitations](Known-Beta-Limitations#ghostty-unicode-rendering-on-apple-silicon) for the Ghostty terminfo and ASCII workarounds. Deck personalization remains future work.
 
 PHASEGLASS provides observation only. It cannot act as an emergency-stop system, thermal safety controller or substitute for independent machine protection. Reported telemetry cannot establish calibration, wiring integrity or physical safety. Discovery projects some generic fields and up to 32 admitted entities. A displayed entity list is a partial view of the configuration. Missing, stale, or unsupported telemetry should stay visibly distinct from current reported values.
 
-[Security and Safety](Security-and-Safety) · [Development and Roadmap](Development-and-Roadmap) · [Candidate view contract](https://github.com/danielbrownjr/klipipe/blob/b03e31340ac3293ddc927fb3fa47141a9eda6f8a/docs/WORKBENCH-VIEWS.md)
+[Security and Safety](Security-and-Safety) · [Development and Roadmap](Development-and-Roadmap) · [Release view contract](https://github.com/danielbrownjr/klipipe/blob/v0.4.0/docs/WORKBENCH-VIEWS.md)

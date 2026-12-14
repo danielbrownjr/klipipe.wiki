@@ -1,17 +1,16 @@
 # Supported Platforms
 
-The package requires Python 3.10 or newer on a Unix-like system. The published wheel is pure Python (`py3-none-any`). That tells you how it is packaged. Use the evidence below to decide how closely your platform matches a tested configuration.
+Klipipe needs Python 3.10 or newer on a Unix-like host. The release wheel is pure Python (`py3-none-any`). The table describes the environments exercised for v0.4.0. Wheel compatibility alone does not establish terminal or printer support.
 
-| Client environment | Published evidence | Scope |
-| --- | --- | --- |
-| Linux x86-64, CPython 3.10–3.15 | v0.2.0 hosted matrix | Six Linux jobs. Separate local wheel and sdist checks used CPython 3.11.18 and 3.14.4. |
-| macOS 15 ARM64, CPython 3.15.2 | v0.2.0 hosted matrix | One hosted macOS job. Other macOS releases and Intel Macs are outside this evidence. |
-| Linux ARMv7 and ARM64 | Earlier userspace emulation in the v0.1.0 release history | Emulated evidence. Native Linux ARM64 evidence for later development builds applies only to those candidates. |
-| iPhone with Blink over SSH | Operator-reported v0.1.1 terminal acceptance | Klipipe ran on a Unix SSH host. Blink supplied the terminal. These results do not establish native iOS installation or PHASEGLASS acceptance. |
-| Windows, WSL, other Unix variants and unlisted terminal clients | No published qualification identified in the v0.2.0 record | Treat as unverified for this baseline. |
+| Client environment | v0.4.0 evidence and scope |
+| --- | --- |
+| Linux x86-64 | Six hosted CPython 3.10–3.15 jobs. Native installed wheel and sdist runs passed 433 tests each with zero skips. |
+| Linux ARM64 | Native installed wheel and sdist runs passed 433 tests each with zero skips on CPython 3.12.16. |
+| Apple Silicon macOS | Hosted macOS 15 with CPython 3.15.2 and native installed CPython 3.15.3 evidence. Each native artifact passed 425 applicable tests and supplemental PTY checks. Eight Linux-specific cases were skipped with accepted coverage limits. The strict native recorder result remained false. |
+| Blink over SSH | Recorded terminal and shell-restoration acceptance over SSH to a Unix host. Klipipe ran on the remote Unix host. |
+| Ghostty on Apple Silicon | Earlier scoped operator and shell-restoration acceptance. The later Unicode display issue is documented under [Known Beta Limitations](Known-Beta-Limitations#ghostty-unicode-rendering-on-apple-silicon). |
+| Other configurations | Earlier native or emulated smoke results for other architectures apply to their own release and configuration. Windows, WSL, Intel macOS, and unlisted clients are outside the cited v0.4.0 coverage. |
 
-The Moonraker/Klipper software-MCU test used Moonraker `73e8d797660c157ba5740820bef4238c5537e731` with Klipper `f7e0207c4e82c1961476874aad070b1dfc76667e`. This identifies the tested upstream pair. There is no general minimum-upstream-version claim here. Printer firmware, OEM variants and physical machine safety have separate evidence requirements.
+The hosted tests and native installed checks cover terminal and software behavior on specific configurations. Earlier upstream simulation exercised a pinned Moonraker/Klipper pair. The earlier physical Moonraker check was scoped to an idle read-only observation with a predecessor candidate. These results give neither a general minimum upstream version nor blanket printer, OEM firmware or controller-native support. [Published qualification and limits](https://github.com/danielbrownjr/klipipe/releases/tag/v0.4.0)
 
-For interactive use, connect from a terminal with a usable `TERM` entry. JSON Lines and redirected input are suited to scripts. [PHASEGLASS terminal requirements](PHASEGLASS#start-the-workbench) are specific to its preview.
-
-[v0.2.0 qualification](https://github.com/danielbrownjr/klipipe/blob/v0.2.0/docs/AFTERIMAGE-QUALIFICATION.md) · [Release and Capability Provenance](Release-and-Capability-Provenance)
+For PHASEGLASS, use foreground TTY input and output with curses and usable full-screen terminfo. With SSH, the client provides the terminal and the remote host must have a matching usable terminfo entry. [PHASEGLASS terminal setup](PHASEGLASS#start-the-workbench) · [Release and Capability Provenance](Release-and-Capability-Provenance)

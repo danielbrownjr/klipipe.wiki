@@ -4,7 +4,7 @@ Afterimage helps macro authors spot a mode or override that changed between two 
 
 ## Try it offline
 
-From the root of the [v0.2.0 source checkout](Installation#install-the-same-version-from-source), with v0.2.0 on your path, run these commands in an interactive shell.
+From the root of the [v0.4.0 source checkout](Installation#install-the-same-version-from-source), with v0.4.0 on your path, run these commands in an interactive shell.
 
 ```bash
 cd docs/examples/afterimage
@@ -14,7 +14,7 @@ klip --compare leaked-before.json mixed-after.json
 klip --compare rounding-before.json rounding-after.json
 ```
 
-The four exits are 10, 0, 11 and 10, respectively. The first two pairs come from a software-MCU exercise. The mixed pair adds synthetic missingness. The rounding pair uses two decimal values observed during simulator review. Each pair has a matching text transcript in the tagged checkout. [Tagged example files](https://github.com/danielbrownjr/klipipe/tree/v0.2.0/docs/examples/afterimage)
+The four exits are 10, 0, 11 and 10, respectively. The first two pairs come from a software-MCU exercise. The mixed pair adds synthetic missingness. The rounding pair uses two decimal values observed during simulator review. Each pair has a matching text transcript in the tagged checkout. [Tagged example files](https://github.com/danielbrownjr/klipipe/tree/v0.4.0/docs/examples/afterimage)
 
 ## Capture before and after
 
