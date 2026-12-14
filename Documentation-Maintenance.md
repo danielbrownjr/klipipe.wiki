@@ -14,14 +14,17 @@ Keep the default examples runnable against the newest published beta. Keep devel
 
 Use flat, stable Title-Case filenames with hyphens. Use extensionless relative page targets. Add new pages to `_Sidebar.md` and provide a next-step or related-page link. Keep small cross-links in `_Footer.md`. Preserve an old inbound route with a short pointer when renaming an established page. Historical claims belong under the version that earned them, with tagged citations.
 
-From the wiki root, use Python 3 for a local check of page links, anchors, sidebar coverage, fenced code and Bash syntax.
+From the wiki root, use Python 3 for a local check of page links, anchors, sidebar coverage, fenced code and shell syntax. Run the regression fixtures when changing the checker.
 
 ```bash
 python3 tools/check-wiki.py
+python3 tests/test_check_wiki.py
 git diff --check
 ```
 
-The link checker uses the source files and GitHub-style heading slugs. Review GitHub rendering and external source links separately. For drift, compare changes since the register's source SHA in `README.md`, `CHANGELOG.md`, `pyproject.toml`, `docs/`, and the CLI/configuration and workbench launch paths. Check source anchors at the referenced version. Re-run the example most closely tied to each changed contract.
+Use inline Markdown links or simple wiki links such as `[[Page-Name]]`, and use unique plain ATX headings such as `## Install the beta` for section anchors. Keep inline code on one line. The checker reports unsupported forms such as reference links, raw HTML anchors and headings with formatting. Use backtick or tilde fences indented by zero to three spaces. Label shell fences `bash`, `shell` (Bash), `sh` or `zsh`. Label display-only code `text` or `json`. Bash and sh are required for their blocks. Installations that check zsh blocks also need zsh.
+
+The checker validates local routes and lists the number of external URLs. Fetch external targets and inspect GitHub rendering separately. For drift, compare changes since the register's source SHA in `README.md`, `CHANGELOG.md`, `pyproject.toml`, `docs/`, and the CLI/configuration and workbench launch paths. Check source anchors at the referenced version. Re-run the example most closely tied to each changed contract.
 
 ## Keep previews and assets scoped
 

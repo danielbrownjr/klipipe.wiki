@@ -18,7 +18,8 @@ The JSON Lines example uses synthetic data. Console records have no request ID, 
 | 4 | Authentication or authorization rejected |
 | 5 | Definitive G-code RPC failure. Earlier lines may have had effects. |
 | 6 | Script execution outcome unknown |
-| 130 / 143 | SIGINT / SIGTERM. An in-flight command can have an unknown outcome. |
+| 130 / 143 | Caught SIGINT / SIGTERM. An in-flight command can have an unknown outcome. |
+| 129 / 131 | Caught SIGHUP / SIGQUIT when the Classic interactive editor is active. An in-flight command can have an unknown outcome. |
 
 Classic keeps bounded stdout and stderr backlogs. Once stdout reaches its 4 MiB backlog limit, the queued prefix is preserved and output is marked incomplete. Normal output draining allows three seconds without progress and up to twelve seconds total. With JSON Lines, look for `output: "incomplete"` on the result where it can be delivered. If stdout cannot deliver the result, Klipipe attempts a fallback JSON result on stderr among other diagnostics. A closed or stalled stream can end mid-record. Use the process status and handle both streams.
 

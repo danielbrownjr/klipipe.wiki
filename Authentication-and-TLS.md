@@ -2,12 +2,13 @@
 
 Moonraker can trust an incoming client according to its authorization configuration. A protected session uses one existing credential. Set `MOONRAKER_API_KEY` for the `X-Api-Key` header or `MOONRAKER_ACCESS_TOKEN` for an `Authorization: Bearer` header. Klipipe expects an already issued key or JWT. It handles neither login nor automatic token renewal. Clear the other variable before switching methods.
 
-This Bash example prompts silently and passes the key to a single local `klip` process. Run it outside shell tracing and substitute your real TLS endpoint.
+Run `bash` first if your current shell is zsh, then paste the example into that Bash session. It prompts silently and passes the key to a single local `klip` process. Run it outside shell tracing and substitute your real TLS endpoint.
 
 ```bash
 (
   unset MOONRAKER_ACCESS_TOKEN
   IFS= read -r -s -p 'Moonraker API key: ' MOONRAKER_API_KEY || exit 1
+  [[ -n "$MOONRAKER_API_KEY" ]] || exit 1
   printf '\n' >&2
   MOONRAKER_API_KEY="$MOONRAKER_API_KEY" \
     klip --url wss://printer.example.net/moonraker/websocket --follow

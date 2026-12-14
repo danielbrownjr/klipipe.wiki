@@ -5,6 +5,6 @@ The published v0.4.0 beta includes [Classic console observation and completion](
 | Item | Status |
 | --- | --- |
 | Constellation, Stargate, Planetary | Exploratory projects outside the published capability set |
-| WP6-U1 Deck Personalization | Deferred future work. Configurable grids, pinned panes and persistent layouts are outside the v0.4.0 feature set. |
+| Deck personalization (customizable layouts) | Deferred future work. Configurable grids, pinned panes and persistent layouts are outside the v0.4.0 feature set. |
 
 These entries indicate current disposition. Release and platform claims follow the evidence in [Release and Capability Provenance](Release-and-Capability-Provenance).

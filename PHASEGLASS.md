@@ -6,7 +6,7 @@ PHASEGLASS is a read-only terminal workbench built around the Neon Deck. It puts
 
 ## Start the workbench
 
-Use these forms after installing v0.4.0. Run on the host that has the candidate installed. The following help commands are local.
+Run these local help commands on the host where Klipipe v0.4.0 is installed.
 
 ```bash
 klip -pg --help
@@ -51,7 +51,7 @@ Moonraker link state and Klippy lifecycle are separate. A live socket can coexis
 | Keys | Action |
 | --- | --- |
 | `d`, `f`, `j` | Deck, focused scope, job and link detail |
-| `1`–`3`, arrows, `[`, `]` | Select scope, page or navigate according to view |
+| `1`–`3`, Up/Down arrows, `[`, `]` | Select scope, page or navigate according to view |
 | `s`, Space | Change scale, hold or release the displayed snapshot |
 | `o`, `c`, `v`, `x` | Timeline, live responses, excerpt disclosure, source filter |
 | `p`, `r`, `/` | Catalog, refresh the catalog, local filter |
@@ -60,7 +60,7 @@ Moonraker link state and Klippy lifecycle are separate. A live socket can coexis
 
 Holding the view freezes what you inspect on screen. It has no effect on machine operation. Typing or pasting outside catalog filtering can invoke navigation keys. If a blocked terminal reader prevents the screen from resetting during termination, the keyboard mode and visible screen may recover separately. Once back at the shell, `reset` can restore a garbled display.
 
-When scripting the launcher for a qualified test harness, ordinary quit exits 0. Argument and startup terminal errors exit 2. Observer or presentation errors, including shutdown overruns, exit 3. Caught SIGINT, SIGTERM, SIGHUP and SIGQUIT map to 130, 143, 129 and 131 respectively. Use a foreground TTY when opening the workbench.
+When scripting the launcher, ordinary quit exits 0. Argument and startup terminal errors exit 2. Observer or presentation errors, including shutdown overruns, exit 3. Caught SIGINT, SIGTERM, SIGHUP and SIGQUIT map to 130, 143, 129 and 131 respectively. Use a foreground TTY when opening the workbench.
 
 ## Compatibility and safety
 
